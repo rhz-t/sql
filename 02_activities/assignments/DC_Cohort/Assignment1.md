@@ -209,5 +209,5 @@ Consider, for example, concepts of fariness, inequality, social structures, marg
 
 
 ```
-Your thoughts...
+Reading these interesting articles helped me reflect and think about how although databases are often seen as neutral, but they embed values that shape how people are categorized and treated. In everyday systems like healthcare and education, data must fit predefined categories, which can exclude or misrepresent those with non-traditional identities or experiences. These systems prioritize efficiency and standardization, sometimes at the cost of fairness. If data reflects existing inequalities, systems may reinforce them. Recognizing these embedded values is essential to designing more inclusive and equitable data systems.
 ```

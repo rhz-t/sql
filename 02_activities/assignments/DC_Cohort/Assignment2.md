@@ -56,7 +56,9 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+I think there are two main ways the bookstore could design a CUSTOMER_ADDRESS table, depending on whether it wants to store only the latest address or maintain a history of changes.
+The first option is a simpler design where each customer has a single row, and the address fields (e.g., street, city, province, postal code, country) are overwritten whenever the customer moves. This approach is easy to manage and works well if only the current address is needed, but it does not preserve any historical data. This is a Type 1 slowly changing dimension.
+The second option is to maintain address history by allowing multiple records per customer. In this case, the table would include a unique primary key (e.g., customer_address_id), a foreign key (customer_id), and fields such as effective_start_date, effective_end_date, and an is_current flag. When a customer updates their address, a new record is inserted rather than overwriting the old one. This preserves historical information for analysis or auditing. This is a Type 2 slowly changing dimension.
 ```
 
 ***
@@ -191,5 +193,6 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
+The article highlights how AI systems rely heavily on hidden human labour. Many people are responsible for labeling and moderating data, often doing repetitive or emotionally difficult work with little recognition or pay. It also shows how bias can be built into AI, since models learn from human-created data that may reflect existing inequalities. Another concern is accountability. When something goes wrong, it’s not always clear who is responsible. Overall, the article challenges the idea that AI is fully independent, showing instead that it is shaped by human decisions, and raising important questions about fairness, labour, and responsibility. Facinating to learn about, and to think about when using AI systems in my own PhD. 
+Ps. I quite like reading these articles when paired with the assignments! 
 ```
